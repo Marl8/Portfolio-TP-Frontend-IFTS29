@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="author" content="Martin Lemberger">
+	<meta name="description" content="Portafolio de desarrollo">
+	<meta name="keywords" content="HTML, CSS, JavaScript">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<!-- Fuentes -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Rubik+Dirt&display=swap" rel="stylesheet">
+
+	<!-- Iconos -->
+	<!-- Iconos Bootstrap-->
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+	<!-- Iconos Fontawesome-->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css" integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+	<!-- CSS -->
+	<link rel="stylesheet" href="style.css">
+	<link rel="icon" href="imagenes/ML-icon.ico" type="image/x-icon">
+	<title>Portafolio | Martin Lemberger</title>
+</head>
+
+<body>
+	<header>
+		<nav class="navbar">
+			<div>
+				<ul class="navbar-nav">
+					<li class="nav-item">
+						<a href="#">
+							<img id="logo-navbar" src="imagenes/ML-modificado.png" alt="Logo de la pagina">
+						</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" aria-current="page" href="#sobre-mi">Sobre mi</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="#proyectos">Proyectos</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="#certificados">Certificados</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="#contacto">Contacto</a>
+					</li>
+				</ul>
+			</div>
+		</nav>
+	</header>
+
+	<main>
+		<section class="main-logo">
+			<div class="banner">
+				<img id="img-principal" src="imagenes/LogoML-celeste-modificado.png" alt="Logo principal de la pagina">
+			</div>
+			<div class="redes">
+				<a href="https://github.com/Marl8" target="_blank" rel="noopener noreferrer">
+					<i class="bi bi-github"></i></a>
+				<a href="https://www.linkedin.com/in/martin-lem/" target="_blank" rel="noopener noreferrer">
+					<i class="bi bi-linkedin"></i></a>
+				<a href="mailto:martinlemberger.dev@gmail.com?subject=Contacto%20Dev." target="_blank" rel="noopener noreferrer">
+					<i class="bi bi-envelope"></i></a>
+			</div>
+		</section>
+		<section id="sobre-mi" class="sobre-mi">
+			<div class="contenedor">
+				<h2 class="titulo-sobreMi">Sobre Mí</h2>
+				<p class="texto-sobreMi">
+					Hola mi nombre es Martín Lemberger. Soy Abogado, apasionado por la tecnología en general
+					y por la programación en particular.
+					Actualmente me estoy formando como desarrollador especializado en Back-End y cuento con
+					conocimientos en Java, Spring, Node JS, C#, Kotlin, HTML5, CSS3, JavaScript y React.
+				</p>
+			</div>
+			<div id="curriculum-container">
+				<h3 class="titulo-curriculum">Curriculum vitae</h3>
+				<a href="imagenes/curriculum/Curriculum.pdf" download class="btn-link">
+					Descargar<i class="bi bi-arrow-down-square"></i>
+					<span class="overlay"></span>
+				</a>
+			</div>
+		</section>	
+		<!-- Experiencia -->
+		<section class="experiencia degrade">
+			<div class="experiencia-container">
+				<div class="columna">
+					<i class="bi-laptop"></i>
+					<h3 class="exp-titulo">Habilidades</h3>
+					<p class="text">
+						Estoy especializado en el desarrollo web en la rama Back-End,
+						principalmente con Java/Spring, SQL y Node JS/Express JS.
+						También poseo conocimientos de Front-End con HTML5, CSS3, JavaScript y React.
+					</p>
+					<div class="badges-contenedor">
+						<i class="fa-brands fa-java"></i>
+						<i class="fa-brands fa-python"></i>
+						<i class="fa-brands fa-html5"></i>
+						<i class="fa-brands fa-css3-alt"></i>
+						<i class="fa-brands fa-square-js"></i>
+						<i class="fa-brands fa-react"></i>
+						<i class="fa-brands fa-git"></i>
+					</div>
+				</div>
+				<div class="columna">
+					<i class="bi-laptop"></i>
+					<h3 class="exp-titulo">Estudios</h3>
+					<p class="text">
+						Comencé estudiando programación de forma autodidacta, actualmente estoy cursando la Tecnicatura Superior
+						en Desarrollo de Software en el IFTS nº 29.
+						He realizado diversos cursos en la UTN y en los programas de Codo a Codo y One Oracle.
+					</p>
+					<div class="badges-contenedor">
+						<span class="badge">IFTS 29</span>
+						<span class="badge">UTN</span>
+						<span class="badge">One Oracle</span>
+						<span class="badge">Codo a Codo</span>
+					</div>
+				</div>
+				<div class="columna">
+					<i class="bi-laptop"></i>
+					<h3 class="exp-titulo">Intereses</h3>
+					<p class="text">
+						Soy un gran aficionado a la lectura, el cine y las series.
+						Soy amante de los deportes en general y especialmente del futbol y
+						el basquet. También me gusta disfrutar de la buena música y de los
+						viajes.
+					</p>
+					<div class="badges-contenedor">
+						<i class="fa-solid fa-book"></i>
+						<i class="fa-solid fa-film"></i>
+						<i class="fa-solid fa-futbol"></i>
+						<i class="fa-solid fa-basketball"></i>
+						<i class="fa-solid fa-music"></i>
+						<i class="fa-solid fa-plane"></i>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section id="proyectos-contacto">
+			<section id="proyectos" class="mis-proyectos">
+				<h2 class="titulo-proyecto text">Mis proyectos</h2>
+				<h3 class="titulo-descripcion text">Estos son algunos de los proyectos que he creado recientemente...</h3>
+				<div class="proyecto-contenedor">
+					<!-- Proyecto 1 -->
+					<div class="proyecto">
+						<img src="imagenes/proyectos/FantasyTravel.png" alt="proyecto Fantasy Travel">
+						<div class="info-adicional">
+							<p>Fantasy Travel</p>
+							<div class="iconos-proyectos">
+								<a href="https://github.com/Marl8/Fantasy-travel-java" target="_blank" rel="noopener noreferrer">
+									<i class="bi bi-github"></i>
+								</a>
+								<a href="https://fantasy-travel.netlify.app/" target="_blank" rel="noopener noreferrer">
+									<i class="bi bi-laptop-fill"></i>
+								</a>
+							</div>
+						</div>
+					</div>
+					<!-- Proyecto 2 -->
+					<div class="proyecto">
+						<img src="imagenes/proyectos/Conferencias.png" alt="Conferencias Bs As">
+						<div class="info-adicional">
+							<p>Conferencias Bs. As.</p>
+							<div class="iconos-proyectos">
+								<a href="https://github.com/Marl8/TP-FrontEnd-Codo-a-Codo-4.0" target="_blank"
+									rel="noopener noreferrer">
+									<i class="bi bi-github"></i>
+								</a>
+								<a href="https://marl8.github.io/TP-FrontEnd-Codo-a-Codo-4.0/" target="_blank"
+									rel="noopener noreferrer">
+									<i class="bi bi-laptop-fill"></i>
+								</a>
+							</div>
+						</div>
+					</div>
+					<!-- Proyecto 3 -->
+					<div class="proyecto">
+						<img src="imagenes/proyectos/Ecommerce-StoreNet.png" alt="proyecto peluqieria canina">
+						<div class="info-adicional">
+							<p>E-commerce StoreNet</p>
+							<div class="iconos-proyectos">
+								<a href="https://github.com/Marl8/Proyecto_Ecommerce_NetStore_React" target="_blank"
+									rel="noopener noreferrer">
+									<i class="bi bi-github"></i>
+								</a>
+								<a href="https://ecommerce-products-marl8.netlify.app/" target="_blank" rel="noopener noreferrer">
+									<i class="bi bi-laptop-fill"></i>
+								</a>
+							</div>
+						</div>
+					</div>
+					<!-- Proyecto 4 -->
+					<div class="proyecto">
+						<img src="imagenes/proyectos/ConsultorioOdontologico.png" alt="Consultorio Odontologico">
+						<div class="info-adicional">
+							<p>Consultorio Odontológico</p>
+							<div class="iconos-proyectos">
+								<a href="https://github.com/Marl8/Consultorio-Odontologico" target="_blank" rel="noopener noreferrer">
+									<i class="bi bi-github"></i>
+								</a>
+								<a href="https://github.com/Marl8/Consultorio-Odontologico" target="_blank" rel="noopener noreferrer">
+									<i class="bi bi-laptop-fill"></i>
+								</a>
+							</div>
+						</div>
+					</div>
+					<!-- Proyecto 5 -->
+					<div class="proyecto">
+						<img src="imagenes/proyectos/login.png" alt="proyecto conversor">
+						<div class="info-adicional">
+							<p>Sistema de Administración de usuarios</p>
+							<div class="iconos-proyectos">
+								<a href="https://github.com/Marl8/Sistema-administrador-de-usuarios" target="_blank"
+									rel="noopener noreferrer">
+									<i class="bi bi-github"></i>
+								</a>
+								<a href="https://github.com/Marl8/Sistema-administrador-de-usuarios" target="_blank"
+									rel="noopener noreferrer">
+									<i class="bi bi-laptop-fill"></i>
+								</a>
+							</div>
+						</div>
+					</div>
+					<!-- Proyecto 6 -->
+					<div class="proyecto">
+						<img src="imagenes/proyectos/Peliculas.png" alt="proyecto Peliculas App">
+						<div class="info-adicional">
+							<p>Películas App</p>
+							<div class="iconos-proyectos">
+								<a href="https://github.com/Marl8/peliculas-app" target="_blank" rel="noopener noreferrer">
+									<i class="bi bi-github"></i>
+								</a>
+								<a href="https://marl8.github.io/peliculas-app/" target="_blank" rel="noopener noreferrer">
+									<i class="bi bi-laptop-fill"></i>
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+				<a href="https://github.com/Marl8?tab=repositories" class="btn-info" target="_blank" rel="noopener noreferrer">
+					Ver más proyectos
+					<i class="bi bi-arrow-right-circle"></i>
+				</a>
+			</section>
+			<section id="contacto" class="contacto">
+				<div class="contenido-contacto">
+					<h2>CONTACTO</h2>
+					<form id="form" action="https://formspree.io/f/xgeblyel" method="POST">
+						<div class="fila">
+							<!-- Formulario -->
+							<div class="col">
+								<input type="text" placeholder="Ingresa tu nombre" name="nombre" id="nombre">
+								<input type="email" placeholder="Dirección de correo" name="correo" id="correo">
+								<textarea name="mensaje" cols="30" rows="10" placeholder="Comentario" id="mensaje"></textarea>
+								<button type="submit">
+									Enviar Mensaje
+									<i class="fa-solid fa-paper-plane"></i>
+									<span class="adicional-boton"></span>
+								</button>
+							</div>
+						</div>
+					</form>
+				</div>
+				<a href="#logo-pagina" class="arriba">
+					<i class="fa-solid fa-angles-up"></i>
+				</a>
+			</section>
+		</section>
+	</main>
+	
+	<footer class="footer">
+			<img class="footer-icono" src="imagenes/ML-modificado.png" width="50" alt="Logo del footer">
+			<div class="redes">
+					<a href="https://github.com/Marl8" target="_blank" rel="noopener noreferrer">
+							<i class="bi bi-github"></i></a>
+					<a href="https://www.linkedin.com/in/martin-lem/" target="_blank" rel="noopener noreferrer">
+							<i class="bi bi-linkedin"></i></a>
+					<a href="mailto:martinlemberger.dev@gmail.com?subject=Contacto%20Dev." target="_blank"
+							rel="noopener noreferrer">
+							<i class="bi bi-envelope"></i></a>
+			</div>
+			<div class="autor">
+					Copyright &copy; 2025 Todos los derechos reservados -
+					<strong>Martin Lemberger</strong>
+			</div>
+	</footer>
+	<script src="index.js"></script>
+	</body>
+</html>
