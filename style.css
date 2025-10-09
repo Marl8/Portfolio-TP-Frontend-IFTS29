@@ -316,6 +316,7 @@ body{
 }
 
 .proyecto{
+    position: relative;
     margin: 0.5rem;
 }
 
@@ -324,6 +325,7 @@ body{
     width: 22rem;
     padding: 2px;
     border-radius: 10px;
+    position: relative;
     transition: all 0.2s ease;
     box-shadow: 10px 10px 30px #0f1010,    
     5px 5px 5px #0f1010;
