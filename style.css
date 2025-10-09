@@ -316,7 +316,6 @@ body{
 }
 
 .proyecto{
-    position: relative;
     margin: 0.5rem;
 }
 
@@ -325,7 +324,6 @@ body{
     width: 22rem;
     padding: 2px;
     border-radius: 10px;
-    display: block;
     transition: all 0.2s ease;
     box-shadow: 10px 10px 30px #0f1010,    
     5px 5px 5px #0f1010;
@@ -376,7 +374,7 @@ body{
 /* ================= Contacto =======================*/
 
 .contacto{
-    background-image: url(imagenes/Mapa-Mundi.png);
+    background-image: url(assets/Mapa-Mundi.png);
     color: #b9dfed;
     padding: 0 0 5rem;
 }
@@ -393,18 +391,16 @@ body{
     padding: 1.25rem 0;
 }
 
-.contacto .fila{
+.contacto form{
     display: flex;
-}
-
-.contacto .col{
+    flex-direction: column;
+    align-items: center;
     width: 70%;
     padding: 10px;
-    position: relative;
     margin: 0 auto;
 }
 
-.contacto .col input, .contacto .col textarea{
+.contacto form input, .contacto form textarea{
     width: 100%;
     padding: 18px;
     border: none;
@@ -486,12 +482,8 @@ body{
 @media screen and (max-width: 1150px) {
 
     .proyecto-contenedor{
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    padding-top: 4rem;
-    margin-bottom: 2.5rem;
-    font-weight: bold;
-}
+        grid-template-columns: 1fr 1fr;
+    }
 }
 
 @media screen and (max-width: 768px) {
@@ -520,7 +512,7 @@ body{
 
     .proyecto-contenedor{
         grid-template-columns: 1fr;
-        padding: 0;
+        padding: 3rem;
     }
 
     .proyecto img{
@@ -530,6 +522,13 @@ body{
 
     .contacto .col input, .contacto .col textarea{
     padding: 1rem 0.5rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .proyecto-contenedor{
+        padding: 0;
     }
 }
     
