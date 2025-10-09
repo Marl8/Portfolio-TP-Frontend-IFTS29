@@ -1,8 +1,8 @@
 
-### Mi portafolio personal de proyectos
+### Trabajo Práctico Nº 2 - Mi portafolio personal de proyectos
 
 
-    Fue realizado con HTML5, CSS3 Boostrap 5.3 y JavaScript.
+Fue realizado con HTML5, CSS3 y JavaScript para la materia Frontend en el marco de la
+Tecnicatura Superior en Desarrollo de Software impartida por el ITFS Nº 29.
 
 
-Enlace [aqui](https://marl8.github.io/) 
