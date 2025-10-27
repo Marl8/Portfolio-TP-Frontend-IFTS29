@@ -51,7 +51,7 @@ body{
     justify-content: center;
     min-height: 28rem;
     text-align: center;
-    background-image: url(assets/2.jpg);
+    background-image: url(../assets/2.jpg);
     background-repeat: no-repeat;
     background-size: cover;
 }
@@ -376,7 +376,7 @@ body{
 /* ================= Contacto =======================*/
 
 .contacto{
-    background-image: url(assets/Mapa-Mundi.png);
+    background-image: url(../assets/Mapa-Mundi.png);
     color: #b9dfed;
     padding: 0 0 5rem;
 }
@@ -492,6 +492,10 @@ body{
 
     .proyecto-contenedor{
         grid-template-columns: 1fr 1fr;
+    }
+
+    .proyecto img{
+        width: 24rem;
     }
 }
 
